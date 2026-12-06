@@ -7,7 +7,7 @@ Every December, coding elves around the world solve fun puzzles — here you'll 
 
 ---
 
-## 🧩 About
+🎄 About
 
 This repository is my personal Advent of Code playground:
 
